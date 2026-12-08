@@ -4,14 +4,22 @@ public class Question {
 
     private String title;
     private String questionText;
-    private String answerText;
-    private char answer;
+    private String[] answers;
+    private int answerIdx;
 
     public Question() {
-
+        title = "blank";
+        questionText = "blank";
+        answers = new String[]{"blank","blank", "blank", "blank"};
+        answerIdx = 0;
     }
 
-    public Question(String title, String questionText, String answerText, char answer) {
+    public Question(String title, String questionText, String[] answers, int answerIdx) {
+        this();
+        this.title = title;
+        this.questionText = questionText;
+        this.answers = answers;
+        this.answerIdx = answerIdx;
     }
 
     public String getTitle() {
@@ -21,13 +29,9 @@ public class Question {
     public String getQuestionText() {
         return questionText;
     }
-
-    public String getAnswerText() {
-        return answerText;
-    }
-
-    public char getAnswer() {
-        return answer;
+    
+    public int getAnswerIdx() {
+        return answerIdx;
     }
 
 }
