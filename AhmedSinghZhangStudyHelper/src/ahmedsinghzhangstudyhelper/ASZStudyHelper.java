@@ -92,11 +92,15 @@ public class ASZStudyHelper extends javax.swing.JFrame {
         jScrollPane2 = new javax.swing.JScrollPane();
         txtSection = new javax.swing.JTextArea();
         panelSummary = new javax.swing.JPanel();
-        jPanel1 = new javax.swing.JPanel();
+        panelEndWords = new javax.swing.JPanel();
         jScrollPane3 = new javax.swing.JScrollPane();
-        jTextArea2 = new javax.swing.JTextArea();
-        jPanel2 = new javax.swing.JPanel();
-        jLabel1 = new javax.swing.JLabel();
+        txtSummary = new javax.swing.JTextArea();
+        panelSummaryLeft = new javax.swing.JPanel();
+        lbYourScore = new javax.swing.JLabel();
+        panelSummaryScore = new javax.swing.JPanel();
+        lbSummaryScore = new javax.swing.JLabel();
+        btnSummaryMenu = new javax.swing.JButton();
+        btnQuizAgian = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setResizable(false);
@@ -431,38 +435,72 @@ public class ASZStudyHelper extends javax.swing.JFrame {
 
         panelSummary.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jPanel1.setBackground(new java.awt.Color(255, 255, 255));
+        panelEndWords.setBackground(new java.awt.Color(255, 255, 255));
 
-        jTextArea2.setColumns(20);
-        jTextArea2.setRows(5);
-        jScrollPane3.setViewportView(jTextArea2);
+        txtSummary.setColumns(20);
+        txtSummary.setFont(new java.awt.Font("Century", 0, 18)); // NOI18N
+        txtSummary.setRows(5);
+        txtSummary.setText("You should work harder...");
+        jScrollPane3.setViewportView(txtSummary);
 
-        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
-        jPanel1.setLayout(jPanel1Layout);
-        jPanel1Layout.setHorizontalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
+        javax.swing.GroupLayout panelEndWordsLayout = new javax.swing.GroupLayout(panelEndWords);
+        panelEndWords.setLayout(panelEndWordsLayout);
+        panelEndWordsLayout.setHorizontalGroup(
+            panelEndWordsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelEndWordsLayout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 482, Short.MAX_VALUE)
+                .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 412, Short.MAX_VALUE)
                 .addContainerGap())
         );
-        jPanel1Layout.setVerticalGroup(
-            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel1Layout.createSequentialGroup()
+        panelEndWordsLayout.setVerticalGroup(
+            panelEndWordsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelEndWordsLayout.createSequentialGroup()
                 .addContainerGap()
                 .addComponent(jScrollPane3, javax.swing.GroupLayout.DEFAULT_SIZE, 502, Short.MAX_VALUE)
                 .addContainerGap())
         );
 
-        panelSummary.add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 10, 500, 520));
+        panelSummary.add(panelEndWords, new org.netbeans.lib.awtextra.AbsoluteConstraints(530, 10, 430, 520));
 
-        jPanel2.setBackground(new java.awt.Color(255, 255, 255));
-        jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+        panelSummaryLeft.setBackground(new java.awt.Color(255, 255, 255));
+        panelSummaryLeft.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel1.setText("Your Score:  10/10");
-        jPanel2.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 120, 201, 85));
+        lbYourScore.setFont(new java.awt.Font("Century", 0, 36)); // NOI18N
+        lbYourScore.setText("Your Score:");
+        panelSummaryLeft.add(lbYourScore, new org.netbeans.lib.awtextra.AbsoluteConstraints(170, 130, -1, 85));
 
-        panelSummary.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 440, 520));
+        lbSummaryScore.setFont(new java.awt.Font("Century", 3, 48)); // NOI18N
+        lbSummaryScore.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lbSummaryScore.setText("0 / 10");
+
+        javax.swing.GroupLayout panelSummaryScoreLayout = new javax.swing.GroupLayout(panelSummaryScore);
+        panelSummaryScore.setLayout(panelSummaryScoreLayout);
+        panelSummaryScoreLayout.setHorizontalGroup(
+            panelSummaryScoreLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(panelSummaryScoreLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(lbSummaryScore, javax.swing.GroupLayout.PREFERRED_SIZE, 310, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        panelSummaryScoreLayout.setVerticalGroup(
+            panelSummaryScoreLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelSummaryScoreLayout.createSequentialGroup()
+                .addContainerGap(9, Short.MAX_VALUE)
+                .addComponent(lbSummaryScore, javax.swing.GroupLayout.PREFERRED_SIZE, 85, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
+
+        panelSummaryLeft.add(panelSummaryScore, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 230, -1, -1));
+
+        btnSummaryMenu.setFont(new java.awt.Font("Century", 1, 18)); // NOI18N
+        btnSummaryMenu.setText("Back To Menu");
+        panelSummaryLeft.add(btnSummaryMenu, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 350, 160, 100));
+
+        btnQuizAgian.setFont(new java.awt.Font("Century", 1, 18)); // NOI18N
+        btnQuizAgian.setText("Quiz Agian!");
+        panelSummaryLeft.add(btnQuizAgian, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 350, 160, 100));
+
+        panelSummary.add(panelSummaryLeft, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 510, 520));
 
         getContentPane().add(panelSummary, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, 540));
 
@@ -530,6 +568,7 @@ public class ASZStudyHelper extends javax.swing.JFrame {
     private javax.swing.JButton btnNotes;
     private javax.swing.JButton btnNotesBack;
     private javax.swing.JButton btnQuiz;
+    private javax.swing.JButton btnQuizAgian;
     private javax.swing.JButton btnQuizBack;
     private javax.swing.JButton btnSection1;
     private javax.swing.JButton btnSection2;
@@ -539,16 +578,13 @@ public class ASZStudyHelper extends javax.swing.JFrame {
     private javax.swing.JButton btnSection6;
     private javax.swing.JButton btnSection7;
     private javax.swing.JButton btnSectionBack;
+    private javax.swing.JButton btnSummaryMenu;
     private javax.swing.JButton jButton2;
-    private javax.swing.JLabel jLabel1;
-    private javax.swing.JPanel jPanel1;
-    private javax.swing.JPanel jPanel2;
     private javax.swing.JPanel jPanel3;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JScrollPane jScrollPane3;
     private javax.swing.JTextArea jTextArea1;
-    private javax.swing.JTextArea jTextArea2;
     private javax.swing.JLabel lbNotesTitle;
     private javax.swing.JLabel lbSection;
     private javax.swing.JLabel lbSectionTitle1;
@@ -558,7 +594,10 @@ public class ASZStudyHelper extends javax.swing.JFrame {
     private javax.swing.JLabel lbSectionTitle5;
     private javax.swing.JLabel lbSectionTitle6;
     private javax.swing.JLabel lbSectionTitle7;
+    private javax.swing.JLabel lbSummaryScore;
     private javax.swing.JLabel lbTitle;
+    private javax.swing.JLabel lbYourScore;
+    private javax.swing.JPanel panelEndWords;
     private javax.swing.JPanel panelMain;
     private javax.swing.JPanel panelNote;
     private javax.swing.JPanel panelNoteTopBar;
@@ -573,7 +612,10 @@ public class ASZStudyHelper extends javax.swing.JFrame {
     private javax.swing.JPanel panelQuizText;
     private javax.swing.JPanel panelSection;
     private javax.swing.JPanel panelSummary;
+    private javax.swing.JPanel panelSummaryLeft;
+    private javax.swing.JPanel panelSummaryScore;
     private javax.swing.JScrollPane scrollPanelNotes;
     private javax.swing.JTextArea txtSection;
+    private javax.swing.JTextArea txtSummary;
     // End of variables declaration//GEN-END:variables
 }
